@@ -38,7 +38,7 @@ function parentheses_are_cancer (command)
 {
     var rx = /[а-яА-Яa-zA-Z](?:\)|\(|9|0){4,}/;
     if (command.indexOf('OBJ_') > -1)
-        return false; // объекты #нинужны
+        return false;   // нет, спасибо
     else
         return command; // ok, пропускаем
 }
