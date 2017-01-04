@@ -57,3 +57,13 @@ function cats (command)
 
 m0s.add_event ('receive', cats); // receive - получение команды с сервера
 ```
+
+В примерах выше использовались явно заданные функции, однако, никто не запрещает использовать и анонимные:
+```javascript
+m0s.add_event ('receive', function (command) {
+    command = command.replace('кошк', 'няяш');
+    return command;
+});
+```
+
+Теперь, когда стало хоть немного стало понятно, как работают события, **настало время изучить [[ru_GalaxyAPI|устройство самой Galaxy]].**
