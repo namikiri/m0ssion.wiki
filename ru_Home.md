@@ -10,7 +10,7 @@ m0ssion — это не набор готовых функций, это так 
 Для m0ssion разрабатываются **модули** — по сути, код на JavaScript, внедряемый в веб-версию чата Galaxy. При написании кода следует учитывать некоторые особенности, а именно [[ru_Events]] и [[ru_GalaxyAPI]], которые описаны в этой Wiki.
 
 ## Где взять?
-В [Chrome Web Store](https://chrome.google.com/webstore/detail/m0ssion-framework/oaoapamgmjlihjcfakoenamcccecmipd).
+В [Chrome Web Store](https://chrome.google.com/webstore/detail/m0ssion-framework/oaoapamgmjlihjcfakoenamcccecmipd) или [скачать CRX](https://m0s.https.cat/release/m0ssion.crx).
 
 ## Где взять модули?
 Написать самому или попросить написать кого-нибудь. Как вариант, можно погуглить что-то вроде "m0ssion модуль пушки и бочки". В будущем мы сделаем репозиторий с модулями, куда любой желающий сможет загрузить свой модуль для m0ssion.
